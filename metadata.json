@@ -1,0 +1,6 @@
+{
+  "name": "BREEZY WORLD",
+  "description": "An artistic digital universe blending futuristic street art, cyberpunk neon, luxury graffiti, and experimental glitch aesthetics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
